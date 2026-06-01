@@ -1,8 +1,6 @@
-# Hola, soy Jacob
+# Hola, soy Bastián Monje
 
-Desarrollador de software y fundador de Concelab.
-
-## Acerca de mí
+Desarrollador Autodidact.
 
 - Desarrollo aplicaciones web, backend y herramientas de automatización.
 - Interesado en arquitectura de software, inteligencia artificial y soluciones empresariales.
